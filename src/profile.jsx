@@ -31,10 +31,42 @@ function TimelineItem({ date, children }) {
 
 export function Awards({ t }) {
   return <div className="profile-content">
-    <TimelineItem date="2025">{t('Outstanding Graduate of Anhui Province', '安徽省优秀毕业生')}</TimelineItem>
-    <TimelineItem date="2025">{t('Outstanding Graduate, USTC', '中国科学技术大学优秀毕业生')}</TimelineItem>
     <TimelineItem date="2024"><strong>{t('National Scholarship', '国家奖学金')}</strong></TimelineItem>
-    <TimelineItem date="2024"><a href={crag}>{t('Meta KDD Cup CRAG Challenge Silver Medal (Tasks 2 and 3)', 'Meta KDD Cup CRAG 挑战赛银牌（任务 2 和 3）')}</a></TimelineItem>
+    <TimelineItem date="2025">{t(
+      <><strong>Outstanding University Graduate of Anhui Province</strong> and Outstanding Graduate, USTC</>,
+      <><strong>安徽省普通高等学校优秀毕业生</strong>、中国科学技术大学校优秀毕业生</>,
+    )}</TimelineItem>
+    <TimelineItem date={t('2025, 2026', '2025、2026')}>{t(
+      <>USTC Graduate Academic Scholarship, <strong>First Prize</strong></>,
+      <>中国科学技术大学研究生学业奖学金<strong>一等奖</strong></>,
+    )}</TimelineItem>
+    <TimelineItem date="2022–2024">{t(
+      'Huawei Scholarship (2022 and 2024) and Longfor Scholarship (2023)',
+      '华为奖学金（2022、2024 年）、龙湖奖学金（2023 年）',
+    )}</TimelineItem>
+  </div>;
+}
+
+export function Competitions({ t }) {
+  return <div className="profile-content">
+    <TimelineItem date="2024">
+      <a href={crag}>{t(
+        <>KDD Cup 2024 CRAG Challenge · <strong>Global Runner-up</strong> (Tasks 2 and 3)</>,
+        <>KDD Cup 2024 CRAG 挑战赛 · <strong>全球亚军</strong>（任务 2 和 3）</>,
+      )}</a>
+    </TimelineItem>
+    <TimelineItem date="2024">{t(
+      <>Ascend AI Innovation Competition · <strong>National Finals Gold Award</strong></>,
+      <>昇腾 AI 创新大赛 · <strong>全国总决赛金奖</strong></>,
+    )}</TimelineItem>
+    <TimelineItem date="2022–2023">{t(
+      <>National Collegiate Computer Systems Capability Competition (Loongson Cup) · <strong>National Finals Merit Award</strong></>,
+      <>全国大学生计算机系统能力培养大赛（龙芯杯） · <strong>全国总决赛优胜奖</strong></>,
+    )}</TimelineItem>
+    <TimelineItem date="2022–2023">{t(
+      <>Chinese Mathematics Competitions for College Students · <strong>Second Prize</strong>, Anhui Division</>,
+      <>全国大学生数学竞赛安徽赛区 · <strong>二等奖</strong></>,
+    )}</TimelineItem>
   </div>;
 }
 

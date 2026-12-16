@@ -5,7 +5,7 @@ import { createRoot } from 'react-dom/client';
 import { LiquiGlass, LiquiThemeProvider } from '@liqui-design/glass';
 import { Dialog } from '@base-ui/react/dialog';
 import { ArrowUpRight, Sun, Moon, Github, Mail, GraduationCap, University, BookOpen, Layers, Compass, BriefcaseBusiness, X, ImagePlus, FileText, Code2, Database, Globe, Trophy, Presentation, Languages, ListFilter, ChevronsDown, ChevronsUp } from 'lucide-react';
-import { About, Research, Awards, Education, Internships, Credits } from './profile.jsx';
+import { About, Research, Awards, Competitions, Education, Internships, Credits } from './profile.jsx';
 import newsData from './news.json';
 import publicationsData from '../publications.json';
 import projectsData from '../projects.json';
@@ -286,6 +286,7 @@ function App() {
       </section>
       <div className="journey-grid">
         <Panel className="section-surface awards-surface"><div id="awards" className="section-anchor" /><SectionHeading t={t} title="Awards" zh="荣誉奖项" /><Awards t={t} /></Panel>
+        <Panel className="section-surface competitions-surface"><div id="competitions" className="section-anchor" /><SectionHeading t={t} title="Competitions" zh="竞赛经历" /><Competitions t={t} /></Panel>
         <Panel className="section-surface experiences-surface"><div id="experiences" className="section-anchor" /><SectionHeading t={t} title="Education" zh="教育经历" /><Education t={t} /></Panel>
         <Panel className="section-surface internships-surface"><div id="internships" className="section-anchor" /><SectionHeading t={t} title="Internships" zh="实习经历" /><Internships t={t} /></Panel>
       </div>
