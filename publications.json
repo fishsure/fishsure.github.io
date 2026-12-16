@@ -118,14 +118,14 @@
       "sortDate": "2027-02-15",
       "thumbnail": "images/publications/3.png",
       "selected": 1,
-      "award": "WSDM 2027",
+      "award": "WSDM 2027 (Oral)",
       "links": {
         "pdf": "https://arxiv.org/abs/2510.10909",
         "code": "https://github.com/ustc-ai4science/PaperArena",
         "project": "https://paperarena-ai.github.io/",
         "data": "https://huggingface.co/datasets/Melmaphother/PaperArena-Data"
       },
-      "awardZh": "WSDM 2027",
+      "awardZh": "WSDM 2027（口头报告）",
       "selectedOrder": 4
     },
     {

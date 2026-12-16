@@ -1,6 +1,25 @@
 [
   {
     "month": "2026-12",
+    "en": "PaperArena is featured in the Stanford AI Index Report 2026 and highlighted as one of the key findings in the Science chapter.",
+    "zh": "PaperArena 被《斯坦福 2026 年人工智能指数报告》收录，并入选 Science 章节的重点发现。",
+    "highlights": [
+      {
+        "highlight": "PaperArena"
+      },
+      {
+        "highlight": "Stanford AI Index Report 2026",
+        "highlightZh": "斯坦福 2026 年人工智能指数报告",
+        "url": "https://hai.stanford.edu/ai-index/2026-ai-index-report/"
+      },
+      {
+        "highlight": "Science",
+        "url": "https://hai.stanford.edu/ai-index/2026-ai-index-report/science"
+      }
+    ]
+  },
+  {
+    "month": "2026-12",
     "en": "CAPO was accepted to AAAI 2027.",
     "zh": "CAPO 被 AAAI 2027 录用。",
     "highlight": "CAPO",
@@ -8,20 +27,10 @@
   },
   {
     "month": "2026-11",
-    "en": "PaperArena was accepted to WSDM 2027.",
-    "zh": "PaperArena 被 WSDM 2027 录用。",
+    "en": "PaperArena is accepted to WSDM 2027 for an oral presentation.",
+    "zh": "PaperArena 被 WSDM 2027 录用并入选口头报告。",
     "highlight": "PaperArena",
     "url": "https://arxiv.org/abs/2510.10909"
-  },
-  {
-    "month": "2026-11",
-    "en": "Mind2Report was presented at CIKM 2026, and Agent-R1 and TabClaw appeared in the demo track.",
-    "zh": "Mind2Report 在 CIKM 2026 报告，Agent-R1 和 TabClaw 入选演示单元。",
-    "highlights": [
-      {"highlight": "Mind2Report", "url": "https://arxiv.org/abs/2601.04879"},
-      {"highlight": "Agent-R1", "url": "https://arxiv.org/abs/2511.14460"},
-      {"highlight": "TabClaw", "url": "https://arxiv.org/abs/2606.10316"}
-    ]
   },
   {
     "month": "2026-10",
@@ -38,12 +47,25 @@
     "url": "https://arxiv.org/abs/2606.09138"
   },
   {
-    "month": "2026-04",
-    "en": "PaperArena was featured in the Science chapter of the Stanford AI Index Report 2026.",
-    "zh": "PaperArena 被《斯坦福 2026 年人工智能指数报告》的科学章节收录。",
+    "month": "2026-08",
+    "en": "Mind2Report is accepted to CIKM 2026 for an oral presentation.",
+    "zh": "Mind2Report 被 CIKM 2026 录用并入选口头报告。",
+    "highlight": "Mind2Report",
+    "url": "https://arxiv.org/abs/2601.04879"
+  },
+  {
+    "month": "2026-08",
+    "en": "Agent-R1 and TabClaw are accepted to the CIKM 2026 Demo Track.",
+    "zh": "Agent-R1 和 TabClaw 被 CIKM 2026 Demo Track 录用。",
     "highlights": [
-      {"highlight": "PaperArena", "url": "https://paperarena-ai.github.io/"},
-      {"highlight": "Stanford AI Index Report 2026", "highlightZh": "斯坦福 2026 年人工智能指数报告", "url": "https://hai.stanford.edu/ai-index/2026-ai-index-report/science"}
+      {
+        "highlight": "Agent-R1",
+        "url": "https://arxiv.org/abs/2511.14460"
+      },
+      {
+        "highlight": "TabClaw",
+        "url": "https://arxiv.org/abs/2606.10316"
+      }
     ]
   },
   {
@@ -59,5 +81,13 @@
     "zh": "PruningRAG 被 CIKM 2025 录用。",
     "highlight": "PruningRAG",
     "url": "https://arxiv.org/abs/2409.13694"
+  },
+  {
+    "month": "2024-07",
+    "en": "Our team wins silver in Tasks 2 and 3 of the Meta KDD Cup 2024 CRAG Challenge.",
+    "zh": "我所在的团队获得 Meta KDD Cup 2024 CRAG 挑战赛任务 2 和 3 银牌。",
+    "highlight": "silver",
+    "highlightZh": "银牌",
+    "url": "https://discourse.aicrowd.com/t/meta-crag-challenge-2024-winners-announcement/10786"
   }
 ]
