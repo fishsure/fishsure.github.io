@@ -26,7 +26,7 @@ export function Research({ t }) {
 }
 
 function TimelineItem({ date, children }) {
-  return <div className="award-item"><span className="award-year">{date}</span><div className="award-desc">{children}</div></div>;
+  return <div className="award-item">{date && <span className="award-year">{date}</span>}<div className="award-desc">{children}</div></div>;
 }
 
 export function Awards({ t }) {
@@ -61,6 +61,12 @@ export function Internships({ t }) {
       <strong>{t('Algorithm Engineer Intern', '大模型算法实习生')}</strong><br />
       <a href="https://www.meituan.com/">{t('Meituan', '美团')}</a> · {t('AIGC Team, Fulfillment Platform, Local Commerce', '核心本地商业 · 履约平台技术部 · AIGC 与数字化组')}<br />
       <small>{t('Optimized the retrieval-augmented generation system in the Rider Assistant app.', '优化骑手助手 App 的检索增强生成系统。')}</small>
+    </TimelineItem>
+    <TimelineItem>
+      <strong><a href="https://www.iflytek.com/">{t('iFLYTEK', '科大讯飞')}</a></strong>
+    </TimelineItem>
+    <TimelineItem>
+      <strong><a href="https://www.huawei.com/">{t('Huawei', '华为')}</a></strong>
     </TimelineItem>
   </div>;
 }
