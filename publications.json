@@ -388,7 +388,8 @@
         "code": "https://github.com/Kawai1Angel/NeoResearch",
         "project": "https://kawai1angel.github.io/NeoResearch/"
       },
-      "selectedOrder": 13
+      "selectedOrder": 13,
+      "thumbnail": "images/publications/neoresearch.png"
     },
     {
       "title": "CastFlow: Bridging Evidence Acquisition and Accurate Prediction in Agentic Time Series Forecasting",
@@ -410,7 +411,8 @@
       "links": {
         "pdf": "https://arxiv.org/abs/2604.27840",
         "code": "https://github.com/Forever-Pan/CastFlow"
-      }
+      },
+      "thumbnail": "images/publications/castflow.png"
     },
     {
       "title": "Routing-Based RAG for Dynamic Question Answering: Lessons from Meta KDD Cup 2024 CRAG",
@@ -433,7 +435,8 @@
         "project": "https://agentr1.github.io/crag-kdd-cup/"
       },
       "award": "FCS 2026",
-      "correspondingAuthor": "Jie Ouyang"
+      "correspondingAuthor": "Jie Ouyang",
+      "thumbnail": "images/publications/routing-rag.jpg"
     }
   ]
 }
