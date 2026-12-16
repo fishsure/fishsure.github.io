@@ -367,7 +367,8 @@
         "code": "https://github.com/ustc-time-series/MemCast"
       },
       "award": "ICML 2026",
-      "selectedOrder": 11
+      "selectedOrder": 11,
+      "thumbnail": "images/publications/memcast.png"
     },
     {
       "title": "NeoResearch: Literature- and Experience-Guided Autonomous Time Series Model Discovery",

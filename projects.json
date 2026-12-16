@@ -247,7 +247,8 @@
         "pdf": "https://proceedings.mlr.press/v306/tao26a.html",
         "preprint": "https://arxiv.org/abs/2602.03164",
         "code": "https://github.com/ustc-time-series/MemCast"
-      }
+      },
+      "thumbnail": "images/publications/memcast.png"
     },
     {
       "title": "NeoResearch: Literature- and Experience-Guided Autonomous Time Series Model Discovery",
