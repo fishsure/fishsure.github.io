@@ -1,0 +1,63 @@
+[
+  {
+    "month": "2026-12",
+    "en": "CAPO was accepted to AAAI 2027.",
+    "zh": "CAPO 被 AAAI 2027 录用。",
+    "highlight": "CAPO",
+    "url": "https://github.com/AgentR1/Claw-R1#news"
+  },
+  {
+    "month": "2026-11",
+    "en": "PaperArena was accepted to WSDM 2027.",
+    "zh": "PaperArena 被 WSDM 2027 录用。",
+    "highlight": "PaperArena",
+    "url": "https://arxiv.org/abs/2510.10909"
+  },
+  {
+    "month": "2026-11",
+    "en": "Mind2Report was presented at CIKM 2026, and Agent-R1 and TabClaw appeared in the demo track.",
+    "zh": "Mind2Report 在 CIKM 2026 报告，Agent-R1 和 TabClaw 入选演示单元。",
+    "highlights": [
+      {"highlight": "Mind2Report", "url": "https://arxiv.org/abs/2601.04879"},
+      {"highlight": "Agent-R1", "url": "https://arxiv.org/abs/2511.14460"},
+      {"highlight": "TabClaw", "url": "https://arxiv.org/abs/2606.10316"}
+    ]
+  },
+  {
+    "month": "2026-10",
+    "en": "PaperScout appeared in Findings of EMNLP 2026.",
+    "zh": "PaperScout 发表于 EMNLP 2026 Findings。",
+    "highlight": "PaperScout",
+    "url": "https://aclanthology.org/2026.findings-emnlp.1743/"
+  },
+  {
+    "month": "2026-09",
+    "en": "AgentWorld was accepted to the ICDM 2026 demo track.",
+    "zh": "AgentWorld 被 ICDM 2026 演示单元录用。",
+    "highlight": "AgentWorld",
+    "url": "https://arxiv.org/abs/2606.09138"
+  },
+  {
+    "month": "2026-04",
+    "en": "PaperArena was featured in the Science chapter of the Stanford AI Index Report 2026.",
+    "zh": "PaperArena 被《斯坦福 2026 年人工智能指数报告》的科学章节收录。",
+    "highlights": [
+      {"highlight": "PaperArena", "url": "https://paperarena-ai.github.io/"},
+      {"highlight": "Stanford AI Index Report 2026", "highlightZh": "斯坦福 2026 年人工智能指数报告", "url": "https://hai.stanford.edu/ai-index/2026-ai-index-report/science"}
+    ]
+  },
+  {
+    "month": "2026-01",
+    "en": "MemWeaver was accepted to The Web Conference 2026.",
+    "zh": "MemWeaver 被 The Web Conference 2026 录用。",
+    "highlight": "MemWeaver",
+    "url": "https://arxiv.org/abs/2510.07713"
+  },
+  {
+    "month": "2025-08",
+    "en": "PruningRAG was accepted to CIKM 2025.",
+    "zh": "PruningRAG 被 CIKM 2025 录用。",
+    "highlight": "PruningRAG",
+    "url": "https://arxiv.org/abs/2409.13694"
+  }
+]

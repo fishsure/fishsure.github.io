@@ -1,66 +1,6 @@
 {
   "projects": [
     {
-      "title": "Meta KDD Cup 2024 CRAG · Comprehensive RAG Benchmark",
-      "authors": [
-        "Jie Ouyang",
-        "Yucong Luo",
-        "Mingyue Cheng",
-        "Daoyu Wang",
-        "Shuo Yu",
-        "Qi Liu",
-        "Enhong Chen"
-      ],
-      "venue": "Committer (Jun. 2024)",
-      "thumbnail": "images/projects/1.png",
-      "selected": 1,
-      "award": "Silver Medal",
-      "links": {
-        "pdf": "https://arxiv.org/abs/2409.15337",
-        "code": "https://github.com/USTCAGI/CRAG-in-KDD-Cup2024"
-      }
-    }
-    ,
-    
-    {
-      "title": "Agent-R1: Training Powerful LLM Agents with End-to-End Reinforcement Learning",
-      "authors": [
-        "Mingyue Cheng",
-        "Jie Ouyang",
-        "Shuo Yu",
-        "Ruiran Yan",
-        "Yucong Luo",
-        "Zirui Liu",        
-        "Daoyu Wang",
-        "Qi Liu",
-        "Enhong Chen"
-      ],
-      "venue": "Committer (May 2025)",
-      "thumbnail": "images/projects/3.png",
-      "selected": 1,
-      "links": {
-        "pdf": "https://arxiv.org/abs/2511.14460",
-        "code": "https://github.com/0russwest0/Agent-R1"
-      }
-    },
-    
-    {
-      "title": "Claw-R1: Empowering OpenClaw with Advanced Agentic RL",
-      "authors": [
-        "Daoyu Wang",
-        "Jie Ouyang",
-        "Shuo Yu",
-        "Mingyue Cheng",
-        "Qi Liu"
-      ],
-      "venue": "Committer (Mar. 2026)",
-      "thumbnail": "images/projects/5.png",
-      "selected": 1,
-      "links": {
-        "code": "https://github.com/AgentR1/Claw-R1"
-      }
-    },
-    {
       "title": "TabClaw: Interactive AI Agent for Table Analysis",
       "authors": [
         "Shuo Yu",
@@ -78,8 +18,54 @@
       "selected": 1,
       "links": {
         "project": "https://agentr1.github.io/tab-claw/",
-        "code": "https://github.com/fishsure/TabClaw"
-      }
+        "code": "https://github.com/fishsure/TabClaw",
+        "pdf": "https://arxiv.org/abs/2606.10316"
+      },
+      "venueZh": "项目贡献者 (Mar. 2026)"
+    },
+    {
+      "title": "Agent-R1: A Unified and Modular Framework for Agentic Reinforcement Learning",
+      "authors": [
+        "Mingyue Cheng",
+        "Jie Ouyang",
+        "Shuo Yu",
+        "Ruiran Yan",
+        "Yucong Luo",
+        "Zirui Liu",
+        "Daoyu Wang",
+        "Qi Liu",
+        "Enhong Chen"
+      ],
+      "venue": "Committer (May 2025)",
+      "thumbnail": "images/projects/3.png",
+      "selected": 1,
+      "links": {
+        "pdf": "https://arxiv.org/abs/2511.14460",
+        "code": "https://github.com/AgentR1/Agent-R1",
+        "data": "https://huggingface.co/datasets/Melmaphother/Agent-R1-data",
+        "website": "https://agentr1.github.io/agent-r1/"
+      },
+      "venueZh": "项目贡献者 (May 2025)"
+    },
+    {
+      "title": "Claw-R1: Empowering OpenClaw with Advanced Agentic RL",
+      "authors": [
+        "Daoyu Wang",
+        "Jie Ouyang",
+        "Shuo Yu",
+        "Mingyue Cheng",
+        "Qi Liu"
+      ],
+      "venue": "Committer (Mar. 2026)",
+      "thumbnail": "images/projects/5.png",
+      "selected": 1,
+      "links": {
+        "code": "https://github.com/AgentR1/Claw-R1",
+        "pdf": "https://arxiv.org/abs/2606.09138",
+        "data": "https://huggingface.co/datasets/Melmaphother/Agent-R1-data",
+        "website": "https://agentr1.github.io/Claw-R1/"
+      },
+      "venueZh": "项目贡献者 (Mar. 2026)"
     },
     {
       "title": "PaperScout (学术乐问): Agentic Academic Paper Search",
@@ -96,13 +82,12 @@
       "venue": "Committer (2026)",
       "thumbnail": "images/publications/7.png",
       "selected": 1,
-      "hideGitHubStars": true,
       "links": {
         "pdf": "https://arxiv.org/abs/2601.10029",
         "code": "https://github.com/pty12345/PaperScout"
-      }
+      },
+      "venueZh": "项目贡献者 (2026)"
     },
-
     {
       "title": "Science-Star: Platform for Building, Extending, and Experimenting with Scientific Agents",
       "authors": [
@@ -118,9 +103,55 @@
       "thumbnail": "images/projects/4.png",
       "selected": 1,
       "links": {
-        "code": "https://github.com/Melmaphother/Science-Star"
+        "code": "https://github.com/ustc-ai4science/Science-Star",
+        "website": "https://ustcagi-sci.github.io/scistar/"
+      },
+      "venueZh": "项目贡献者 (Aug. 2025)"
+    },
+    {
+      "title": "Meta KDD Cup 2024 CRAG · Comprehensive RAG Benchmark",
+      "authors": [
+        "Jie Ouyang",
+        "Yucong Luo",
+        "Mingyue Cheng",
+        "Daoyu Wang",
+        "Shuo Yu",
+        "Qi Liu",
+        "Enhong Chen"
+      ],
+      "venue": "Committer (Jun. 2024)",
+      "thumbnail": "images/projects/1.png",
+      "selected": 1,
+      "award": "Silver Medal",
+      "links": {
+        "pdf": "https://arxiv.org/abs/2409.15337",
+        "code": "https://github.com/USTCAGI/CRAG-in-KDD-Cup2024",
+        "data": "https://github.com/facebookresearch/CRAG/blob/main/docs/dataset.md#download-crag-data",
+        "website": "https://agentr1.github.io/crag-kdd-cup/"
+      },
+      "venueZh": "项目贡献者 (Jun. 2024)",
+      "awardZh": "银牌"
+    },
+    {
+      "title": "GIFT-Eval: General Time Series Forecasting Leaderboard",
+      "authors": [
+        "Daoyu Wang",
+        "Shuo Yu",
+        "Mingyue Cheng",
+        "Qi Liu"
+      ],
+      "venue": "CastStar team · GIFT-Eval submission (June 2026)",
+      "venueZh": "CastStar 团队 · GIFT-Eval 榜单提交（2026 年 6 月）",
+      "thumbnail": "images/projects/gift-eval.png",
+      "selected": 0,
+      "award": "Benchmark submission",
+      "awardZh": "榜单提交",
+      "links": {
+        "code": "https://github.com/SalesforceAIResearch/gift-eval/blob/main/notebooks/caststar.ipynb",
+        "data": "https://huggingface.co/datasets/Salesforce/GiftEval",
+        "website": "https://ustc-time-series.github.io/CastStar/",
+        "leaderboard": "https://huggingface.co/spaces/Salesforce/GIFT-Eval"
       }
     }
   ]
 }
-

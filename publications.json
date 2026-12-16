@@ -19,7 +19,9 @@
       "links": {
         "pdf": "https://arxiv.org/abs/2603.07528",
         "code": "https://github.com/fishsure/TableMind-PP"
-      }
+      },
+      "sortDate": "2026-03-08",
+      "selectedOrder": 3
     },
     {
       "title": "PaperScout: An Autonomous Agent for Academic Paper Search with Process-Aware Sequence-Level Policy Optimization",
@@ -29,20 +31,27 @@
         "Mingyue Cheng",
         "Qingchuan Li",
         "Zirui Liu",
+        "Daoyu Wang",
         "Mingfan Pan",
         "Shuo Yu",
-        "Qi Liu"
+        "Qi Liu",
+        "Enhong Chen"
       ],
-      "venue": "Preprint (2026)",
+      "correspondingAuthor": "Mingyue Cheng",
+      "venue": "Findings of the Association for Computational Linguistics: EMNLP 2026",
+      "sortDate": "2026-10-24",
       "thumbnail": "images/publications/7.png",
-      "selected": 0,
-      "award": "",
+      "selected": 1,
+      "award": "EMNLP 2026 Findings",
       "links": {
-        "pdf": "https://arxiv.org/abs/2601.10029"
-      }
+        "pdf": "https://aclanthology.org/2026.findings-emnlp.1743/",
+        "code": "https://github.com/AgentR1/PaperScout",
+        "project": "https://agentr1.github.io/paperscout/"
+      },
+      "selectedOrder": 9
     },
     {
-      "title": "Mind2Report: A Cognitive Deep Research Agent for Expert-Level Commercial Report Synthesis",
+      "title": "Mind2Report: Expert-Level Commercial Report Synthesis via Cognitive Deep Research Agent",
       "authors": [
         "Mingyue Cheng",
         "Daoyu Wang",
@@ -55,14 +64,19 @@
         "Mingkang Long",
         "Enhong Chen"
       ],
-      "venue": "Preprint (2026)",
+      "correspondingAuthor": "Qi Liu",
+      "venue": "35th ACM International Conference on Information and Knowledge Management",
+      "sortDate": "2026-11-07",
       "thumbnail": "images/publications/6.png",
       "selected": 1,
-      "award": "",
+      "award": "CIKM 2026 (Oral)",
       "links": {
         "pdf": "https://arxiv.org/abs/2601.04879",
-        "code": "https://github.com/Melmaphother/Mind2Report"
-      }
+        "code": "https://github.com/ustc-ai4science/Mind2Report",
+        "data": "https://huggingface.co/datasets/Melmaphother/Mind2Report",
+        "project": "https://agentr1.github.io/mind2report/"
+      },
+      "selectedOrder": 7
     },
     {
       "title": "MemWeaver: A Hierarchical Memory from Textual Interactive Behaviors for Personalized Generation",
@@ -75,35 +89,44 @@
         "Ze Guo",
         "Xiaoyu Tao"
       ],
-      "venue": "The Web Conference (WWW 2026)",
+      "correspondingAuthor": "Mingyue Cheng",
+      "venue": "35th ACM Web Conference",
+      "sortDate": "2026-06-29",
       "thumbnail": "images/publications/1.png",
       "selected": 1,
-      "award": "Accepted",
+      "award": "WWW 2026",
       "links": {
         "pdf": "https://arxiv.org/abs/2510.07713",
-        "code": "https://github.com/fishsure/MemWeaver"
-      }
-    }
-    ,
+        "code": "https://github.com/fishsure/MemWeaver",
+        "benchmark": "https://lamp-benchmark.github.io/download"
+      },
+      "selectedOrder": 1
+    },
     {
       "title": "PaperArena: An Evaluation Benchmark for Tool-Augmented Agentic Reasoning on Scientific Literature",
       "authors": [
         "Daoyu Wang",
         "Mingyue Cheng",
-        "Qi Liu",
         "Shuo Yu",
         "Zirui Liu",
-        "Ze Guo"
+        "Ze Guo",
+        "Xin Li",
+        "Qi Liu"
       ],
-      "venue": "Preprint (2025)",
+      "correspondingAuthor": "Mingyue Cheng",
+      "venue": "20th ACM International Conference on Web Search and Data Mining",
+      "sortDate": "2027-02-15",
       "thumbnail": "images/publications/3.png",
       "selected": 1,
-      "award": "",
+      "award": "WSDM 2027",
       "links": {
         "pdf": "https://arxiv.org/abs/2510.10909",
-        "code": "https://github.com/Melmaphother/PaperArena",
-        "project": "https://paperarena-ai.github.io/"
-      }
+        "code": "https://github.com/ustc-ai4science/PaperArena",
+        "project": "https://paperarena-ai.github.io/",
+        "data": "https://huggingface.co/datasets/Melmaphother/PaperArena-Data"
+      },
+      "awardZh": "WSDM 2027",
+      "selectedOrder": 4
     },
     {
       "title": "Multi-Source Knowledge Pruning for Retrieval-Augmented Generation: A Benchmark and Empirical Study",
@@ -113,17 +136,24 @@
         "Qi Liu",
         "Daoyu Wang",
         "Jiqian Yang",
-        "et al."
+        "Jie Ouyang",
+        "Yucong Luo",
+        "Chenyi Lei",
+        "Enhong Chen"
       ],
-      "venue": "ACM International Conference on Information and Knowledge Management (CIKM 2025)",
+      "correspondingAuthor": "Mingyue Cheng",
+      "venue": "34th ACM International Conference on Information and Knowledge Management",
+      "sortDate": "2025-11-10",
       "thumbnail": "images/publications/2.png",
       "selected": 1,
-      "award": "Accepted",
+      "award": "CIKM 2025",
       "links": {
         "pdf": "https://arxiv.org/abs/2409.13694",
         "code": "https://github.com/USTCAGI/PruningRAG",
-        "project": "https://ustc-rag-x.github.io/"
-      }
+        "project": "https://ustc-rag-x.github.io/",
+        "data": "https://huggingface.co/datasets/fishsure/RM3QA"
+      },
+      "selectedOrder": 10
     },
     {
       "title": "Revisiting the Solution of Meta KDD Cup 2024: CRAG",
@@ -136,18 +166,30 @@
         "Qi Liu",
         "Enhong Chen"
       ],
-      "venue": "Preprint (2024)",
+      "correspondingAuthor": "Mingyue Cheng",
+      "venue": "2024 KDD Cup CRAG Workshop",
+      "sortDate": "2024-08-27",
       "thumbnail": "images/publications/4.png",
       "selected": 0,
-      "award": "",
+      "award": "KDD Cup 2024",
       "links": {
         "pdf": "https://arxiv.org/abs/2409.15337",
-        "code": "https://github.com/USTCAGI/CRAG-in-KDD-Cup2024"
+        "code": "https://github.com/USTCAGI/CRAG-in-KDD-Cup2024",
+        "data": "https://github.com/facebookresearch/CRAG/blob/main/docs/dataset.md#download-crag-data",
+        "project": "https://agentr1.github.io/crag-kdd-cup/"
       }
     },
     {
       "title": "A Survey on Knowledge-Oriented Retrieval-Augmented Generation",
-      "authors": ["Mingyue Cheng", "Yucong Luo", "Jie Ouyang", "Qi Liu", "Huijie Liu", "Li Li", "Shuo Yu", "et al."
+      "authors": [
+        "Mingyue Cheng",
+        "Yucong Luo",
+        "Jie Ouyang",
+        "Qi Liu",
+        "Huijie Liu",
+        "Li Li",
+        "Shuo Yu",
+        "et al."
       ],
       "venue": "Preprint (2025)",
       "thumbnail": "images/publications/5.png",
@@ -155,6 +197,139 @@
       "award": "",
       "links": {
         "pdf": "https://arxiv.org/abs/2503.10677"
+      },
+      "sortDate": "2025-03-13"
+    },
+    {
+      "title": "AgentWorld: A Data Factory for Training LLM Agents from Multi-Turn Interactions",
+      "authors": [
+        "Daoyu Wang",
+        "Mingyue Cheng",
+        "Qingchuan Li",
+        "Shuo Yu",
+        "Jie Ouyang",
+        "Qi Liu",
+        "Enhong Chen"
+      ],
+      "venue": "26th IEEE International Conference on Data Mining (Demo Track)",
+      "sortDate": "2026-11-12",
+      "thumbnail": "images/publications/claw-r1.png",
+      "selected": 1,
+      "award": "ICDM 2026 Demo",
+      "awardZh": "ICDM 2026 Demo Track",
+      "links": {
+        "pdf": "https://arxiv.org/abs/2606.09138",
+        "code": "https://github.com/AgentR1/Claw-R1",
+        "data": "https://huggingface.co/datasets/Melmaphother/Agent-R1-data",
+        "project": "https://agentr1.github.io/Claw-R1/"
+      },
+      "selectedOrder": 8
+    },
+    {
+      "title": "Agent-R1: A Unified and Modular Framework for Agentic Reinforcement Learning",
+      "authors": [
+        "Mingyue Cheng",
+        "Shuo Yu",
+        "Daoyu Wang",
+        "Qingchuan Li",
+        "Xiaoyu Tao",
+        "Jie Ouyang",
+        "Yucong Luo",
+        "Yitong Zhou",
+        "Qi Liu",
+        "Enhong Chen"
+      ],
+      "correspondingAuthor": "Qi Liu",
+      "venue": "35th ACM International Conference on Information and Knowledge Management (Demo Track)",
+      "sortDate": "2026-11-07",
+      "thumbnail": "images/publications/agent-r1.png",
+      "selected": 1,
+      "award": "CIKM 2026 Demo",
+      "awardZh": "CIKM 2026 Demo Track",
+      "links": {
+        "pdf": "https://arxiv.org/abs/2511.14460",
+        "code": "https://github.com/AgentR1/Agent-R1",
+        "data": "https://huggingface.co/datasets/Melmaphother/Agent-R1-data",
+        "project": "https://agentr1.github.io/agent-r1/"
+      },
+      "selectedOrder": 6
+    },
+    {
+      "title": "TabClaw: An Interactive and Self-Evolving Agent for Spreadsheet Manipulation and Table Reasoning",
+      "authors": [
+        "Mingyue Cheng",
+        "Shuo Yu",
+        "Daoyu Wang",
+        "Qingchuan Li",
+        "Xiaoyu Tao",
+        "Qingyang Mao",
+        "Yitong Zhou",
+        "Qi Liu"
+      ],
+      "correspondingAuthor": "Qi Liu",
+      "venue": "35th ACM International Conference on Information and Knowledge Management (Demo Track)",
+      "sortDate": "2026-11-07",
+      "thumbnail": "images/publications/tabclaw.png",
+      "selected": 1,
+      "award": "CIKM 2026 Demo",
+      "awardZh": "CIKM 2026 Demo Track",
+      "links": {
+        "pdf": "https://arxiv.org/abs/2606.10316",
+        "code": "https://github.com/ustc-table-mining/TabClaw",
+        "project": "https://agentr1.github.io/tab-claw/"
+      },
+      "selectedOrder": 2
+    },
+    {
+      "title": "CAPO: Critic-Guided Action-Aligned Policy Optimization for Advancing LLM Agent Capabilities",
+      "authors": [
+        "Daoyu Wang",
+        "Qingchuan Li",
+        "Mingyue Cheng",
+        "Shuo Yu",
+        "Jie Ouyang",
+        "Chunli Liu",
+        "Shijin Wang",
+        "Qi Liu",
+        "Enhong Chen"
+      ],
+      "correspondingAuthor": "Mingyue Cheng",
+      "venue": "41st Annual AAAI Conference on Artificial Intelligence",
+      "sortDate": "2027-02-16",
+      "thumbnail": "images/publications/capo.png",
+      "selected": 1,
+      "award": "AAAI 2027",
+      "links": {
+        "pdf": "https://arxiv.org/abs/2604.18401",
+        "code": "https://github.com/AgentR1/CAPO",
+        "data": "https://huggingface.co/datasets/Melmaphother/Agent-R1-data",
+        "project": "https://agentr1.github.io/capo/"
+      },
+      "selectedOrder": 5
+    },
+    {
+      "title": "A Comprehensive Survey of the LLM-Based Agent: The Contextual Cognition Perspective",
+      "authors": [
+        "Mingyue Cheng",
+        "Daoyu Wang",
+        "Shuo Yu",
+        "Qingchuan Li",
+        "Jie Ouyang",
+        "Yucong Luo",
+        "Yiju Zhang",
+        "Qi Liu",
+        "Enhong Chen"
+      ],
+      "correspondingAuthor": "Qi Liu",
+      "venue": "Preprint (2026)",
+      "venueZh": "预印本（2026）",
+      "sortDate": "2026-04-14",
+      "thumbnail": "images/publications/agent-survey.png",
+      "selected": 0,
+      "award": "",
+      "links": {
+        "pdf": "https://www.preprints.org/manuscript/202604.0935",
+        "project": "https://agentr1.github.io/"
       }
     }
   ]
