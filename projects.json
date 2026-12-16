@@ -1,38 +1,38 @@
 {
   "projects": [
     {
-      "title": "TabClaw: Interactive AI Agent for Table Analysis",
+      "title": "TabClaw: An Interactive and Self-Evolving Agent for Spreadsheet Manipulation and Table Reasoning",
       "authors": [
+        "Mingyue Cheng",
         "Shuo Yu",
         "Daoyu Wang",
         "Qingchuan Li",
         "Xiaoyu Tao",
         "Qingyang Mao",
         "Yitong Zhou",
-        "Mingyue Cheng",
-        "Qi Liu",
-        "Enhong Chen"
+        "Qi Liu"
       ],
       "venue": "Committer (Mar. 2026)",
       "thumbnail": "images/projects/6.png",
       "selected": 1,
       "links": {
         "project": "https://agentr1.github.io/tab-claw/",
-        "code": "https://github.com/fishsure/TabClaw",
+        "code": "https://github.com/ustc-table-mining/TabClaw",
         "pdf": "https://arxiv.org/abs/2606.10316"
       },
-      "venueZh": "项目贡献者 (Mar. 2026)"
+      "venueZh": "贡献者（2026 年 3 月）"
     },
     {
       "title": "Agent-R1: A Unified and Modular Framework for Agentic Reinforcement Learning",
       "authors": [
         "Mingyue Cheng",
-        "Jie Ouyang",
         "Shuo Yu",
-        "Ruiran Yan",
-        "Yucong Luo",
-        "Zirui Liu",
         "Daoyu Wang",
+        "Qingchuan Li",
+        "Xiaoyu Tao",
+        "Jie Ouyang",
+        "Yucong Luo",
+        "Yitong Zhou",
         "Qi Liu",
         "Enhong Chen"
       ],
@@ -45,7 +45,9 @@
         "data": "https://huggingface.co/datasets/Melmaphother/Agent-R1-data",
         "website": "https://agentr1.github.io/agent-r1/"
       },
-      "venueZh": "项目贡献者 (May 2025)"
+      "venueZh": "贡献者（2025 年 5 月）",
+      "award": "1,682 Stars",
+      "awardZh": "1,682 个 GitHub Stars"
     },
     {
       "title": "Claw-R1: Empowering OpenClaw with Advanced Agentic RL",
@@ -65,28 +67,57 @@
         "data": "https://huggingface.co/datasets/Melmaphother/Agent-R1-data",
         "website": "https://agentr1.github.io/Claw-R1/"
       },
-      "venueZh": "项目贡献者 (Mar. 2026)"
+      "venueZh": "贡献者（2026 年 3 月）",
+      "award": "193 Stars",
+      "awardZh": "193 个 GitHub Stars"
     },
     {
-      "title": "PaperScout (学术乐问): Agentic Academic Paper Search",
+      "title": "GIFT-Eval: General Time Series Forecasting Leaderboard",
+      "authors": [
+        "Daoyu Wang",
+        "Shuo Yu",
+        "Mingyue Cheng",
+        "Qi Liu"
+      ],
+      "venue": "CastStar team · 1st by MASE rank and 2nd by CRPS rank (July 2, 2026)",
+      "venueZh": "CastStar 团队 · MASE 排名第一，CRPS 排名第二（2026 年 7 月 2 日）",
+      "thumbnail": "images/projects/gift-eval.png",
+      "selected": 1,
+      "award": "1st by MASE",
+      "awardZh": "MASE 排名第一",
+      "links": {
+        "code": "https://github.com/SalesforceAIResearch/gift-eval/blob/main/notebooks/caststar.ipynb",
+        "data": "https://huggingface.co/datasets/Salesforce/GiftEval",
+        "website": "https://ustc-time-series.github.io/CastStar/",
+        "leaderboard": "https://huggingface.co/spaces/Salesforce/GIFT-Eval",
+        "results": "https://github.com/ustc-time-series/CastStar"
+      }
+    },
+    {
+      "title": "PaperScout (学术乐问): An Autonomous Agent for Academic Paper Search",
       "authors": [
         "Tingyue Pan",
         "Jie Ouyang",
         "Mingyue Cheng",
         "Qingchuan Li",
         "Zirui Liu",
+        "Daoyu Wang",
         "Mingfan Pan",
         "Shuo Yu",
-        "Qi Liu"
+        "Qi Liu",
+        "Enhong Chen"
       ],
       "venue": "Committer (2026)",
       "thumbnail": "images/publications/7.png",
       "selected": 1,
       "links": {
-        "pdf": "https://arxiv.org/abs/2601.10029",
-        "code": "https://github.com/pty12345/PaperScout"
+        "pdf": "https://aclanthology.org/2026.findings-emnlp.1743/",
+        "code": "https://github.com/AgentR1/PaperScout",
+        "project": "https://agentr1.github.io/paperscout/",
+        "preprint": "https://arxiv.org/abs/2601.10029",
+        "demo": "https://lewen.bdaa.pro/"
       },
-      "venueZh": "项目贡献者 (2026)"
+      "venueZh": "贡献者（2026 年）"
     },
     {
       "title": "Science-Star: Platform for Building, Extending, and Experimenting with Scientific Agents",
@@ -106,7 +137,9 @@
         "code": "https://github.com/ustc-ai4science/Science-Star",
         "website": "https://ustcagi-sci.github.io/scistar/"
       },
-      "venueZh": "项目贡献者 (Aug. 2025)"
+      "venueZh": "贡献者（2025 年 8 月）",
+      "award": "755 Stars",
+      "awardZh": "755 个 GitHub Stars"
     },
     {
       "title": "Meta KDD Cup 2024 CRAG · Comprehensive RAG Benchmark",
@@ -129,28 +162,130 @@
         "data": "https://github.com/facebookresearch/CRAG/blob/main/docs/dataset.md#download-crag-data",
         "website": "https://agentr1.github.io/crag-kdd-cup/"
       },
-      "venueZh": "项目贡献者 (Jun. 2024)",
+      "venueZh": "贡献者（2024 年 6 月）",
       "awardZh": "银牌"
     },
     {
-      "title": "GIFT-Eval: General Time Series Forecasting Leaderboard",
+      "title": "MemWeaver: A Hierarchical Memory from Textual Interactive Behaviors for Personalized Generation",
       "authors": [
-        "Daoyu Wang",
         "Shuo Yu",
         "Mingyue Cheng",
+        "Daoyu Wang",
+        "Qi Liu",
+        "Zirui Liu",
+        "Ze Guo",
+        "Xiaoyu Tao"
+      ],
+      "venue": "First author and repository contributor",
+      "venueZh": "论文第一作者及仓库贡献者",
+      "selected": 1,
+      "links": {
+        "pdf": "https://arxiv.org/abs/2510.07713",
+        "code": "https://github.com/fishsure/MemWeaver",
+        "benchmark": "https://lamp-benchmark.github.io/download"
+      },
+      "thumbnail": "images/publications/1.png"
+    },
+    {
+      "title": "TableMind++: An Uncertainty-Aware Programmatic Agent for Tool-Augmented Table Reasoning",
+      "authors": [
+        "Mingyue Cheng",
+        "Shuo Yu",
+        "Chuang Jiang",
+        "Xiaoyu Tao",
+        "Qingyang Mao",
+        "Jie Ouyang",
+        "Qi Liu",
+        "Enhong Chen"
+      ],
+      "venue": "Research co-author and repository contributor",
+      "venueZh": "论文合作者及仓库贡献者",
+      "selected": 0,
+      "links": {
+        "pdf": "https://arxiv.org/abs/2603.07528",
+        "code": "https://github.com/fishsure/TableMind-PP"
+      },
+      "thumbnail": "images/publications/8.png"
+    },
+    {
+      "title": "PaperArena: An Evaluation Benchmark for Tool-Augmented Agentic Reasoning on Scientific Literature",
+      "authors": [
+        "Daoyu Wang",
+        "Mingyue Cheng",
+        "Shuo Yu",
+        "Zirui Liu",
+        "Ze Guo",
+        "Xin Li",
         "Qi Liu"
       ],
-      "venue": "CastStar team · GIFT-Eval submission (June 2026)",
-      "venueZh": "CastStar 团队 · GIFT-Eval 榜单提交（2026 年 6 月）",
-      "thumbnail": "images/projects/gift-eval.png",
+      "venue": "Research co-author",
+      "venueZh": "论文合作者",
       "selected": 0,
-      "award": "Benchmark submission",
-      "awardZh": "榜单提交",
       "links": {
-        "code": "https://github.com/SalesforceAIResearch/gift-eval/blob/main/notebooks/caststar.ipynb",
-        "data": "https://huggingface.co/datasets/Salesforce/GiftEval",
-        "website": "https://ustc-time-series.github.io/CastStar/",
-        "leaderboard": "https://huggingface.co/spaces/Salesforce/GIFT-Eval"
+        "pdf": "https://arxiv.org/abs/2510.10909",
+        "code": "https://github.com/ustc-ai4science/PaperArena",
+        "project": "https://paperarena-ai.github.io/",
+        "data": "https://huggingface.co/datasets/Melmaphother/PaperArena-Data"
+      },
+      "thumbnail": "images/publications/3.png"
+    },
+    {
+      "title": "MemCast: Memory-Driven Time Series Forecasting with Experience-Conditioned Reasoning",
+      "authors": [
+        "Xiaoyu Tao",
+        "Mingyue Cheng",
+        "Ze Guo",
+        "Shuo Yu",
+        "Yaguo Liu",
+        "Qi Liu",
+        "Shijin Wang"
+      ],
+      "venue": "Research co-author",
+      "venueZh": "论文合作者",
+      "selected": 0,
+      "links": {
+        "pdf": "https://proceedings.mlr.press/v306/tao26a.html",
+        "preprint": "https://arxiv.org/abs/2602.03164",
+        "code": "https://github.com/ustc-time-series/MemCast"
+      }
+    },
+    {
+      "title": "NeoResearch: Literature- and Experience-Guided Autonomous Time Series Model Discovery",
+      "authors": [
+        "Ze Guo",
+        "Mingyue Cheng",
+        "Xiaoyu Tao",
+        "Shuo Yu",
+        "Shangtong Ye"
+      ],
+      "venue": "Research co-author",
+      "venueZh": "论文合作者",
+      "selected": 0,
+      "links": {
+        "pdf": "https://arxiv.org/abs/2611.18235",
+        "code": "https://github.com/Kawai1Angel/NeoResearch",
+        "project": "https://kawai1angel.github.io/NeoResearch/"
+      }
+    },
+    {
+      "title": "CastFlow: Bridging Evidence Acquisition and Accurate Prediction in Agentic Time Series Forecasting",
+      "authors": [
+        "Bokai Pan",
+        "Mingyue Cheng",
+        "Xiaoyu Tao",
+        "Zhiding Liu",
+        "Shuo Yu",
+        "Yuchong Wu",
+        "Qi Liu",
+        "Defu Lian",
+        "Enhong Chen"
+      ],
+      "venue": "Research co-author",
+      "venueZh": "论文合作者",
+      "selected": 0,
+      "links": {
+        "pdf": "https://arxiv.org/abs/2604.27840",
+        "code": "https://github.com/Forever-Pan/CastFlow"
       }
     }
   ]

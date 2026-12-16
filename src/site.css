@@ -236,3 +236,5 @@ a:hover { color: var(--accent-hover); }
 .desktop-nav a { display: inline-flex; align-items: center; gap: 6px; }
 .work-links a { gap: 5px; }
 @media (max-width: 760px) { .email-link { display: flex; line-height: 1.6; align-items: flex-start; } .email-link > svg { margin-top: 2px; } }
+
+.work-card.text-only, .work-card.text-only .work-content { display: block; }

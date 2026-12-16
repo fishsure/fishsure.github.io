@@ -46,7 +46,8 @@
       "links": {
         "pdf": "https://aclanthology.org/2026.findings-emnlp.1743/",
         "code": "https://github.com/AgentR1/PaperScout",
-        "project": "https://agentr1.github.io/paperscout/"
+        "project": "https://agentr1.github.io/paperscout/",
+        "preprint": "https://arxiv.org/abs/2601.10029"
       },
       "selectedOrder": 9
     },
@@ -189,16 +190,25 @@
         "Huijie Liu",
         "Li Li",
         "Shuo Yu",
-        "et al."
+        "Bohou Zhang",
+        "Jiawei Cao",
+        "Jie Ma",
+        "Daoyu Wang",
+        "Enhong Chen"
       ],
-      "venue": "Preprint (2025)",
+      "venue": "ACM Transactions on Information Systems",
       "thumbnail": "images/publications/5.png",
-      "selected": 0,
-      "award": "",
+      "selected": 1,
+      "award": "ACM TOIS 2026",
       "links": {
-        "pdf": "https://arxiv.org/abs/2503.10677"
+        "pdf": "https://arxiv.org/abs/2503.10677",
+        "doi": "https://doi.org/10.1145/3833415",
+        "code": "https://github.com/USTCAGI/Awesome-Papers-Retrieval-Augmented-Generation"
       },
-      "sortDate": "2025-03-13"
+      "sortDate": "2026-10-21",
+      "correspondingAuthor": "Qi Liu",
+      "venueZh": "ACM Transactions on Information Systems（信息系统汇刊）",
+      "selectedOrder": 12
     },
     {
       "title": "AgentWorld: A Data Factory for Training LLM Agents from Multi-Turn Interactions",
@@ -221,9 +231,12 @@
         "pdf": "https://arxiv.org/abs/2606.09138",
         "code": "https://github.com/AgentR1/Claw-R1",
         "data": "https://huggingface.co/datasets/Melmaphother/Agent-R1-data",
-        "project": "https://agentr1.github.io/Claw-R1/"
+        "project": "https://agentr1.github.io/Claw-R1/",
+        "preprint": "https://arxiv.org/abs/2606.09138v1"
       },
-      "selectedOrder": 8
+      "selectedOrder": 8,
+      "note": "Earlier preprint title: Claw-R1: A Step-Level Data Middleware System for Agentic Reinforcement Learning",
+      "noteZh": "首版预印本题名：Claw-R1: A Step-Level Data Middleware System for Agentic Reinforcement Learning"
     },
     {
       "title": "Agent-R1: A Unified and Modular Framework for Agentic Reinforcement Learning",
@@ -250,7 +263,8 @@
         "pdf": "https://arxiv.org/abs/2511.14460",
         "code": "https://github.com/AgentR1/Agent-R1",
         "data": "https://huggingface.co/datasets/Melmaphother/Agent-R1-data",
-        "project": "https://agentr1.github.io/agent-r1/"
+        "project": "https://agentr1.github.io/agent-r1/",
+        "doi": "https://doi.org/10.1145/3799682.3840255"
       },
       "selectedOrder": 6
     },
@@ -331,6 +345,94 @@
         "pdf": "https://www.preprints.org/manuscript/202604.0935",
         "project": "https://agentr1.github.io/"
       }
+    },
+    {
+      "title": "MemCast: Memory-Driven Time Series Forecasting with Experience-Conditioned Reasoning",
+      "authors": [
+        "Xiaoyu Tao",
+        "Mingyue Cheng",
+        "Ze Guo",
+        "Shuo Yu",
+        "Yaguo Liu",
+        "Qi Liu",
+        "Shijin Wang"
+      ],
+      "venue": "43rd International Conference on Machine Learning",
+      "venueZh": "第 43 届国际机器学习会议",
+      "sortDate": "2026-07-06",
+      "selected": 1,
+      "links": {
+        "pdf": "https://proceedings.mlr.press/v306/tao26a.html",
+        "preprint": "https://arxiv.org/abs/2602.03164",
+        "code": "https://github.com/ustc-time-series/MemCast"
+      },
+      "award": "ICML 2026",
+      "selectedOrder": 11
+    },
+    {
+      "title": "NeoResearch: Literature- and Experience-Guided Autonomous Time Series Model Discovery",
+      "authors": [
+        "Ze Guo",
+        "Mingyue Cheng",
+        "Xiaoyu Tao",
+        "Shuo Yu",
+        "Shangtong Ye"
+      ],
+      "venue": "Preprint (2026)",
+      "venueZh": "预印本（2026）",
+      "sortDate": "2026-11-13",
+      "selected": 1,
+      "links": {
+        "pdf": "https://arxiv.org/abs/2611.18235",
+        "code": "https://github.com/Kawai1Angel/NeoResearch",
+        "project": "https://kawai1angel.github.io/NeoResearch/"
+      },
+      "selectedOrder": 13
+    },
+    {
+      "title": "CastFlow: Bridging Evidence Acquisition and Accurate Prediction in Agentic Time Series Forecasting",
+      "authors": [
+        "Bokai Pan",
+        "Mingyue Cheng",
+        "Xiaoyu Tao",
+        "Zhiding Liu",
+        "Shuo Yu",
+        "Yuchong Wu",
+        "Qi Liu",
+        "Defu Lian",
+        "Enhong Chen"
+      ],
+      "venue": "Preprint (2026)",
+      "venueZh": "预印本（2026）",
+      "sortDate": "2026-04-30",
+      "selected": 0,
+      "links": {
+        "pdf": "https://arxiv.org/abs/2604.27840",
+        "code": "https://github.com/Forever-Pan/CastFlow"
+      }
+    },
+    {
+      "title": "Routing-Based RAG for Dynamic Question Answering: Lessons from Meta KDD Cup 2024 CRAG",
+      "authors": [
+        "Jie Ouyang",
+        "Yucong Luo",
+        "Mingyue Cheng",
+        "Daoyu Wang",
+        "Shuo Yu",
+        "Qi Liu",
+        "Enhong Chen"
+      ],
+      "venue": "Frontiers of Computer Science",
+      "venueZh": "Frontiers of Computer Science（计算机科学前沿）",
+      "sortDate": "2026-04-17",
+      "selected": 0,
+      "links": {
+        "pdf": "https://journal.hep.com.cn/fcs/EN/10.1007/s11704-026-51987-z",
+        "code": "https://github.com/USTCAGI/CRAG-in-KDD-Cup2024",
+        "project": "https://agentr1.github.io/crag-kdd-cup/"
+      },
+      "award": "FCS 2026",
+      "correspondingAuthor": "Jie Ouyang"
     }
   ]
 }

@@ -20,10 +20,10 @@
   },
   {
     "month": "2026-12",
-    "en": "CAPO was accepted to AAAI 2027.",
+    "en": "CAPO is accepted to AAAI 2027.",
     "zh": "CAPO 被 AAAI 2027 录用。",
     "highlight": "CAPO",
-    "url": "https://github.com/AgentR1/Claw-R1#news"
+    "url": "https://arxiv.org/abs/2604.18401"
   },
   {
     "month": "2026-11",
@@ -33,6 +33,13 @@
     "url": "https://arxiv.org/abs/2510.10909"
   },
   {
+    "month": "2026-11",
+    "en": "The NeoResearch preprint is available on arXiv.",
+    "zh": "NeoResearch 预印本已在 arXiv 发布。",
+    "highlight": "NeoResearch",
+    "url": "https://arxiv.org/abs/2611.18235"
+  },
+  {
     "month": "2026-10",
     "en": "PaperScout appeared in Findings of EMNLP 2026.",
     "zh": "PaperScout 发表于 EMNLP 2026 Findings。",
@@ -40,9 +47,16 @@
     "url": "https://aclanthology.org/2026.findings-emnlp.1743/"
   },
   {
+    "month": "2026-10",
+    "en": "Our Knowledge-Oriented RAG Survey was published in ACM TOIS.",
+    "zh": "我们的 Knowledge-Oriented RAG Survey 发表于 ACM TOIS。",
+    "highlight": "Knowledge-Oriented RAG Survey",
+    "url": "https://doi.org/10.1145/3833415"
+  },
+  {
     "month": "2026-09",
-    "en": "AgentWorld was accepted to the ICDM 2026 demo track.",
-    "zh": "AgentWorld 被 ICDM 2026 演示单元录用。",
+    "en": "The Claw-R1 demo paper, AgentWorld, was accepted to the ICDM 2026 Demo Track.",
+    "zh": "Claw-R1 的演示论文 AgentWorld 被 ICDM 2026 演示单元录用。",
     "highlight": "AgentWorld",
     "url": "https://arxiv.org/abs/2606.09138"
   },
@@ -69,9 +83,37 @@
     ]
   },
   {
+    "month": "2026-07",
+    "en": "MemCast appeared in the ICML 2026 proceedings.",
+    "zh": "MemCast 发表于 ICML 2026。",
+    "highlight": "MemCast",
+    "url": "https://proceedings.mlr.press/v306/tao26a.html"
+  },
+  {
+    "month": "2026-07",
+    "en": "CastStar ranked first by MASE and second by CRPS on GIFT-Eval on July 2.",
+    "zh": "在 7 月 2 日的 GIFT-Eval 评测中，CastStar 的 MASE 排名第一，CRPS 排名第二。",
+    "highlight": "CastStar",
+    "url": "https://github.com/ustc-time-series/CastStar"
+  },
+  {
+    "month": "2026-04",
+    "en": "The CastFlow preprint is available on arXiv.",
+    "zh": "CastFlow 预印本已在 arXiv 发布。",
+    "highlight": "CastFlow",
+    "url": "https://arxiv.org/abs/2604.27840"
+  },
+  {
+    "month": "2026-04",
+    "en": "Our Routing-Based RAG paper was published online in Frontiers of Computer Science.",
+    "zh": "我们的 Routing-Based RAG 论文在 Frontiers of Computer Science 在线发表。",
+    "highlight": "Routing-Based RAG",
+    "url": "https://journal.hep.com.cn/fcs/EN/10.1007/s11704-026-51987-z"
+  },
+  {
     "month": "2026-01",
-    "en": "MemWeaver was accepted to The Web Conference 2026.",
-    "zh": "MemWeaver 被 The Web Conference 2026 录用。",
+    "en": "MemWeaver is accepted to The Web Conference 2026 (WWW).",
+    "zh": "MemWeaver 被 The Web Conference 2026（WWW）录用。",
     "highlight": "MemWeaver",
     "url": "https://arxiv.org/abs/2510.07713"
   },

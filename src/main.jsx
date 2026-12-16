@@ -58,13 +58,14 @@ const sections = [
   ['awards', 'Journey', '经历', BriefcaseBusiness],
 ];
 const linkLabels = {
-  pdf: ['Paper', '论文'], code: ['Code', '代码'], data: ['Data', '数据'],
+  pdf: ['Paper', '论文'], preprint: ['Preprint', '预印本'], doi: ['Publisher', '出版页面'],
+  results: ['Results', '评测结果'], demo: ['Live demo', '在线演示'], code: ['Code', '代码'], data: ['Data', '数据'],
   benchmark: ['Benchmark', '评测基准'],
   project: ['Website', '项目主页'], website: ['Website', '项目主页'], leaderboard: ['Leaderboard', '排行榜'],
   poster: ['Poster', '海报'], slides: ['Slides', '幻灯片'],
 };
 const linkIcons = {
-  pdf: FileText, code: Code2, data: Database, benchmark: Database,
+  pdf: FileText, preprint: FileText, doi: FileText, results: Trophy, demo: Globe, code: Code2, data: Database, benchmark: Database,
   project: Globe, website: Globe, leaderboard: Trophy, poster: Presentation, slides: Presentation,
 };
 const allPublications = [...publicationsData.publications]
@@ -150,11 +151,11 @@ function SectionHeading({ t, title, zh, filter, onFilter }) {
 }
 function WorkCard({ item, type, t, onPreview }) {
   const correspondingAuthorLabel = t('Corresponding Author', '通讯作者');
-  return <article className={`work-card ${type}`}>
-    <button className="work-image" onClick={() => onPreview(item)} aria-label={t(`Enlarge figure: ${item.title}`, `查看大图：${item.title}`)}>
+  return <article className={`work-card ${type}${item.thumbnail ? '' : ' text-only'}`}>
+    {item.thumbnail && <button className="work-image" onClick={() => onPreview(item)} aria-label={t(`Enlarge figure: ${item.title}`, `查看大图：${item.title}`)}>
       <img src={item.thumbnail} alt={item.title} loading="lazy" />
       <span className="image-hint"><ImagePlus size={16} /></span>
-    </button>
+    </button>}
     <div className="work-content">
       <div className="work-meta"><span className="venue-badge">{(item.award && t(item.award, item.awardZh || item.award)) || (type === 'publication' ? t('Preprint', '预印本') : t('Open source', '开源项目'))}</span></div>
       <h3>{item.title}</h3>
@@ -170,7 +171,10 @@ function WorkCard({ item, type, t, onPreview }) {
           </React.Fragment>;
         })}
       </p>
-      <p className="venue">{t(item.venue, item.venueZh || item.venue)}</p>
+      <p className="venue">
+        {t(item.venue, item.venueZh || item.venue)}
+        {item.note && <><br />{t(item.note, item.noteZh || item.note)}</>}
+      </p>
       <div className="work-links">{Object.entries(item.links || {}).map(([key, href]) => { const Icon = linkIcons[key] || Globe; return <a key={key} href={href} target="_blank" rel="noreferrer"><Icon size={14} aria-hidden="true" />{t(...(linkLabels[key] || [key, key]))}</a>; })}</div>
     </div>
   </article>;
