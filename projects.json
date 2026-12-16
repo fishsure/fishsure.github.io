@@ -72,28 +72,6 @@
       "awardZh": "193 个 GitHub Stars"
     },
     {
-      "title": "GIFT-Eval: General Time Series Forecasting Leaderboard",
-      "authors": [
-        "Shuo Yu",
-        "Daoyu Wang",
-        "Mingyue Cheng",
-        "Qi Liu"
-      ],
-      "venue": "CastStar team · 1st by MASE rank and 2nd by CRPS rank (July 2, 2026)",
-      "venueZh": "CastStar 团队 · MASE 排名第一，CRPS 排名第二（2026 年 7 月 2 日）",
-      "thumbnail": "images/projects/gift-eval.png",
-      "selected": 1,
-      "award": "1st by MASE",
-      "awardZh": "MASE 排名第一",
-      "links": {
-        "code": "https://github.com/SalesforceAIResearch/gift-eval/blob/main/notebooks/caststar.ipynb",
-        "data": "https://huggingface.co/datasets/Salesforce/GiftEval",
-        "website": "https://ustc-time-series.github.io/CastStar/",
-        "leaderboard": "https://huggingface.co/spaces/Salesforce/GIFT-Eval",
-        "results": "https://github.com/ustc-time-series/CastStar"
-      }
-    },
-    {
       "title": "PaperScout (学术乐问): An Autonomous Agent for Academic Paper Search",
       "authors": [
         "Tingyue Pan",
@@ -120,26 +98,26 @@
       "venueZh": "贡献者（2026 年）"
     },
     {
-      "title": "Science-Star: Platform for Building, Extending, and Experimenting with Scientific Agents",
+      "title": "GIFT-Eval: General Time Series Forecasting Leaderboard",
       "authors": [
-        "Daoyu Wang",
-        "Qingchuan Li",
-        "Tian Gao",
         "Shuo Yu",
-        "Xiaoyu Tao",
+        "Daoyu Wang",
         "Mingyue Cheng",
         "Qi Liu"
       ],
-      "venue": "Committer (Aug. 2025)",
-      "thumbnail": "images/projects/4.png",
+      "venue": "CastStar team · 1st by MASE rank and 2nd by CRPS rank (July 2, 2026)",
+      "venueZh": "CastStar 团队 · MASE 排名第一，CRPS 排名第二（2026 年 7 月 2 日）",
+      "thumbnail": "images/projects/gift-eval.png",
       "selected": 1,
+      "award": "1st by MASE",
+      "awardZh": "MASE 排名第一",
       "links": {
-        "code": "https://github.com/ustc-ai4science/Science-Star",
-        "website": "https://ustcagi-sci.github.io/scistar/"
-      },
-      "venueZh": "贡献者（2025 年 8 月）",
-      "award": "755 Stars",
-      "awardZh": "755 个 GitHub Stars"
+        "code": "https://github.com/SalesforceAIResearch/gift-eval/blob/main/notebooks/caststar.ipynb",
+        "data": "https://huggingface.co/datasets/Salesforce/GiftEval",
+        "website": "https://ustc-time-series.github.io/CastStar/",
+        "leaderboard": "https://huggingface.co/spaces/Salesforce/GIFT-Eval",
+        "results": "https://github.com/ustc-time-series/CastStar"
+      }
     },
     {
       "title": "Meta KDD Cup 2024 CRAG · Comprehensive RAG Benchmark",
@@ -166,6 +144,28 @@
       "awardZh": "银牌"
     },
     {
+      "title": "Science-Star: Platform for Building, Extending, and Experimenting with Scientific Agents",
+      "authors": [
+        "Daoyu Wang",
+        "Qingchuan Li",
+        "Tian Gao",
+        "Shuo Yu",
+        "Xiaoyu Tao",
+        "Mingyue Cheng",
+        "Qi Liu"
+      ],
+      "venue": "Committer (Aug. 2025)",
+      "thumbnail": "images/projects/4.png",
+      "selected": 0,
+      "links": {
+        "code": "https://github.com/ustc-ai4science/Science-Star",
+        "website": "https://ustcagi-sci.github.io/scistar/"
+      },
+      "venueZh": "贡献者（2025 年 8 月）",
+      "award": "755 Stars",
+      "awardZh": "755 个 GitHub Stars"
+    },
+    {
       "title": "MemWeaver: A Hierarchical Memory from Textual Interactive Behaviors for Personalized Generation",
       "authors": [
         "Shuo Yu",
@@ -178,7 +178,7 @@
       ],
       "venue": "First author and repository contributor",
       "venueZh": "论文第一作者及仓库贡献者",
-      "selected": 1,
+      "selected": 0,
       "links": {
         "pdf": "https://arxiv.org/abs/2510.07713",
         "code": "https://github.com/fishsure/MemWeaver",

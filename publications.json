@@ -21,7 +21,7 @@
         "code": "https://github.com/fishsure/TableMind-PP"
       },
       "sortDate": "2026-03-08",
-      "selectedOrder": 3
+      "selectedOrder": 5
     },
     {
       "title": "PaperScout: An Autonomous Agent for Academic Paper Search with Process-Aware Sequence-Level Policy Optimization",
@@ -41,15 +41,14 @@
       "venue": "Findings of the Association for Computational Linguistics: EMNLP 2026",
       "sortDate": "2026-10-24",
       "thumbnail": "images/publications/7.png",
-      "selected": 1,
+      "selected": 0,
       "award": "EMNLP 2026 Findings",
       "links": {
         "pdf": "https://aclanthology.org/2026.findings-emnlp.1743/",
         "code": "https://github.com/AgentR1/PaperScout",
         "project": "https://agentr1.github.io/paperscout/",
         "preprint": "https://arxiv.org/abs/2601.10029"
-      },
-      "selectedOrder": 9
+      }
     },
     {
       "title": "Mind2Report: Expert-Level Commercial Report Synthesis via Cognitive Deep Research Agent",
@@ -69,15 +68,14 @@
       "venue": "35th ACM International Conference on Information and Knowledge Management",
       "sortDate": "2026-11-07",
       "thumbnail": "images/publications/6.png",
-      "selected": 1,
+      "selected": 0,
       "award": "CIKM 2026 (Oral)",
       "links": {
         "pdf": "https://arxiv.org/abs/2601.04879",
         "code": "https://github.com/ustc-ai4science/Mind2Report",
         "data": "https://huggingface.co/datasets/Melmaphother/Mind2Report",
         "project": "https://agentr1.github.io/mind2report/"
-      },
-      "selectedOrder": 7
+      }
     },
     {
       "title": "MemWeaver: A Hierarchical Memory from Textual Interactive Behaviors for Personalized Generation",
@@ -127,7 +125,7 @@
         "data": "https://huggingface.co/datasets/Melmaphother/PaperArena-Data"
       },
       "awardZh": "WSDM 2027（口头报告）",
-      "selectedOrder": 4
+      "selectedOrder": 6
     },
     {
       "title": "Multi-Source Knowledge Pruning for Retrieval-Augmented Generation: A Benchmark and Empirical Study",
@@ -154,7 +152,7 @@
         "project": "https://ustc-rag-x.github.io/",
         "data": "https://huggingface.co/datasets/fishsure/RM3QA"
       },
-      "selectedOrder": 10
+      "selectedOrder": 3
     },
     {
       "title": "Revisiting the Solution of Meta KDD Cup 2024: CRAG",
@@ -198,7 +196,7 @@
       ],
       "venue": "ACM Transactions on Information Systems",
       "thumbnail": "images/publications/5.png",
-      "selected": 1,
+      "selected": 0,
       "award": "ACM TOIS 2026",
       "links": {
         "pdf": "https://arxiv.org/abs/2503.10677",
@@ -207,8 +205,7 @@
       },
       "sortDate": "2026-10-21",
       "correspondingAuthor": "Qi Liu",
-      "venueZh": "ACM Transactions on Information Systems（信息系统汇刊）",
-      "selectedOrder": 12
+      "venueZh": "ACM Transactions on Information Systems（信息系统汇刊）"
     },
     {
       "title": "AgentWorld: A Data Factory for Training LLM Agents from Multi-Turn Interactions",
@@ -224,7 +221,7 @@
       "venue": "26th IEEE International Conference on Data Mining (Demo Track)",
       "sortDate": "2026-11-12",
       "thumbnail": "images/publications/claw-r1.png",
-      "selected": 1,
+      "selected": 0,
       "award": "ICDM 2026 Demo",
       "awardZh": "ICDM 2026 Demo Track",
       "links": {
@@ -234,7 +231,6 @@
         "project": "https://agentr1.github.io/Claw-R1/",
         "preprint": "https://arxiv.org/abs/2606.09138v1"
       },
-      "selectedOrder": 8,
       "note": "Earlier preprint title: Claw-R1: A Step-Level Data Middleware System for Agentic Reinforcement Learning",
       "noteZh": "首版预印本题名：Claw-R1: A Step-Level Data Middleware System for Agentic Reinforcement Learning"
     },
@@ -266,7 +262,7 @@
         "project": "https://agentr1.github.io/agent-r1/",
         "doi": "https://doi.org/10.1145/3799682.3840255"
       },
-      "selectedOrder": 6
+      "selectedOrder": 4
     },
     {
       "title": "TabClaw: An Interactive and Self-Evolving Agent for Spreadsheet Manipulation and Table Reasoning",
@@ -319,7 +315,7 @@
         "data": "https://huggingface.co/datasets/Melmaphother/Agent-R1-data",
         "project": "https://agentr1.github.io/capo/"
       },
-      "selectedOrder": 5
+      "selectedOrder": 7
     },
     {
       "title": "A Comprehensive Survey of the LLM-Based Agent: The Contextual Cognition Perspective",
@@ -367,7 +363,7 @@
         "code": "https://github.com/ustc-time-series/MemCast"
       },
       "award": "ICML 2026",
-      "selectedOrder": 11,
+      "selectedOrder": 8,
       "thumbnail": "images/publications/memcast.png"
     },
     {
@@ -382,13 +378,12 @@
       "venue": "Preprint (2026)",
       "venueZh": "预印本（2026）",
       "sortDate": "2026-11-13",
-      "selected": 1,
+      "selected": 0,
       "links": {
         "pdf": "https://arxiv.org/abs/2611.18235",
         "code": "https://github.com/Kawai1Angel/NeoResearch",
         "project": "https://kawai1angel.github.io/NeoResearch/"
       },
-      "selectedOrder": 13,
       "thumbnail": "images/publications/neoresearch.png"
     },
     {
