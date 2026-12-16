@@ -94,7 +94,6 @@ h3 { font-size: 16px; line-height: 1.55; font-weight: 600; margin: 0 0 7px; }
 .award-item { display: grid; grid-template-columns: 60px 1fr; gap: 18px; padding: 12px 0; font-size: calc(14px + var(--reading-size-adjustment, 0px)); line-height: 1.75; }
 .award-year { font-size: 13px; color: var(--muted); font-variant-numeric: tabular-nums; }
 .award-desc { color: var(--ink); }
-.award-desc:only-child { grid-column: -2 / -1; }
 :is(.experiences-surface, .internships-surface) .award-item { grid-template-columns: 180px 1fr; gap: 24px; padding: 17px 0; }
 .award-desc strong { font-weight: 600; color: var(--accent); }
 .award-desc small { display: inline-block; margin-top: 5px; font-size: 13px; color: var(--muted); line-height: 1.7; }

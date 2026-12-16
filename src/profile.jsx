@@ -26,7 +26,7 @@ export function Research({ t }) {
 }
 
 function TimelineItem({ date, children }) {
-  return <div className="award-item">{date && <span className="award-year">{date}</span>}<div className="award-desc">{children}</div></div>;
+  return <div className="award-item"><span className="award-year">{date}</span><div className="award-desc">{children}</div></div>;
 }
 
 export function Awards({ t }) {
@@ -57,16 +57,23 @@ export function Education({ t }) {
 
 export function Internships({ t }) {
   return <div className="profile-content">
+    <TimelineItem date={t('Mar. 2026 – Jun. 2026', '2026 年 3 月至 6 月')}>
+      <strong>{t('LLM Algorithm Intern', '大模型算法实习生')}</strong><br />
+      <a href="https://www.huawei.com/">{t('Huawei', '华为')}</a> · {t('2012 Laboratories, Central Research Institute / Application Scenario Innovation Lab', '2012 实验室中央研究院 / 应用场景创新实验室')}<br />
+      {t('Hefei, China (remote)', '中国，合肥（线上）')}<br />
+      <small>{t(
+        'Developed an intelligent forecasting system for energy applications, building multivariate models that combine historical time-series data with external variables such as weather and holidays. Worked on time-series feature modeling, forecast ensembling, and feedback-based optimization to improve forecast accuracy and stability in real-world operations.',
+        '参与能源场景智能预测系统研发，构建融合历史时序数据和天气、节假日等外生变量的多变量预测模型。围绕时间序列特征感知、多模型预测结果融合和预测反馈优化开展研究，提升实际业务中的预测精度与稳定性。',
+      )}</small>
+    </TimelineItem>
+    <TimelineItem date={t('Oct. 2025 – Jan. 2026', '2025 年 10 月至 2026 年 1 月')}>
+      <strong>{t('LLM Algorithm Intern', '大模型算法实习生')}</strong><br />
+      <a href="https://www.iflytek.com/">{t('iFLYTEK', '科大讯飞')}</a> · {t('AI Engineering Institute · Hefei, China', '讯飞 AI 工程院 · 中国，合肥')}
+    </TimelineItem>
     <TimelineItem date={t('Nov. 2024 – Mar. 2025', '2024 年 11 月至 2025 年 3 月')}>
       <strong>{t('Algorithm Engineer Intern', '大模型算法实习生')}</strong><br />
       <a href="https://www.meituan.com/">{t('Meituan', '美团')}</a> · {t('AIGC Team, Fulfillment Platform, Local Commerce', '核心本地商业 · 履约平台技术部 · AIGC 与数字化组')}<br />
       <small>{t('Optimized the retrieval-augmented generation system in the Rider Assistant app.', '优化骑手助手 App 的检索增强生成系统。')}</small>
-    </TimelineItem>
-    <TimelineItem>
-      <strong><a href="https://www.iflytek.com/">{t('iFLYTEK', '科大讯飞')}</a></strong>
-    </TimelineItem>
-    <TimelineItem>
-      <strong><a href="https://www.huawei.com/">{t('Huawei', '华为')}</a></strong>
     </TimelineItem>
   </div>;
 }
