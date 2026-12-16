@@ -58,22 +58,31 @@ export function Education({ t }) {
 export function Internships({ t }) {
   return <div className="profile-content">
     <TimelineItem date={t('Mar. 2026 – Jun. 2026', '2026 年 3 月至 6 月')}>
-      <strong>{t('LLM Algorithm Intern', '大模型算法实习生')}</strong><br />
+      <strong>{t('LLM Algorithm Intern · Intelligent Energy Forecasting', '大模型算法实习生 · 能源场景智能预测系统')}</strong><br />
       <a href="https://www.huawei.com/">{t('Huawei', '华为')}</a> · {t('2012 Laboratories, Central Research Institute / Application Scenario Innovation Lab', '2012 实验室中央研究院 / 应用场景创新实验室')}<br />
       {t('Hefei, China (remote)', '中国，合肥（线上）')}<br />
       <small>{t(
-        'Developed an intelligent forecasting system for energy applications, building multivariate models that combine historical time-series data with external variables such as weather and holidays. Worked on time-series feature modeling, forecast ensembling, and feedback-based optimization to improve forecast accuracy and stability in real-world operations.',
-        '参与能源场景智能预测系统研发，构建融合历史时序数据和天气、节假日等外生变量的多变量预测模型。围绕时间序列特征感知、多模型预测结果融合和预测反馈优化开展研究，提升实际业务中的预测精度与稳定性。',
+        'Contributed to an intelligent forecasting system for energy applications, building multivariate models that combine historical time-series data with exogenous variables such as weather and holidays. Studied time-series feature modeling, combinations of forecasts from multiple models, and feedback-based optimization to improve forecast accuracy and stability in real-world operations.',
+        '参与面向能源场景的智能预测系统研发，构建融合历史时序数据与天气、节假日等外生变量的多变量预测模型。围绕时间序列特征感知、多模型预测结果融合与预测反馈优化机制开展研究，提高实际业务场景下的预测精度与稳定性。',
       )}</small>
     </TimelineItem>
     <TimelineItem date={t('Oct. 2025 – Jan. 2026', '2025 年 10 月至 2026 年 1 月')}>
-      <strong>{t('LLM Algorithm Intern', '大模型算法实习生')}</strong><br />
-      <a href="https://www.iflytek.com/">{t('iFLYTEK', '科大讯飞')}</a> · {t('AI Engineering Institute · Hefei, China', '讯飞 AI 工程院 · 中国，合肥')}
+      <strong>{t('LLM Algorithm Intern · Deep Research System', '大模型算法实习生 · Deep Research 系统研发')}</strong><br />
+      <a href="https://www.iflytek.com/cn/">{t('iFLYTEK', '科大讯飞')}</a> · {t('AI Engineering Institute', '讯飞 AI 工程院')}<br />
+      {t('Hefei, China', '中国，合肥')}<br />
+      <small>{t(
+        'Helped design and build a Deep Research Agent that automates information retrieval and long-form report writing for complex business questions. Its workflow clarifies user intent, searches recursively, manages memory dynamically, and refines reports in multiple passes. The agent collects, filters, and synthesizes web evidence to produce structured business analysis reports.',
+        '参与设计并开发 Deep Research Agent 系统，面向复杂商业问题实现自动化信息检索与长文报告生成。系统通过意图澄清、递归搜索、动态记忆管理与迭代报告生成，在网络中自动收集、筛选并整合证据，生成结构化商业分析报告。',
+      )}</small>
     </TimelineItem>
     <TimelineItem date={t('Nov. 2024 – Mar. 2025', '2024 年 11 月至 2025 年 3 月')}>
-      <strong>{t('Algorithm Engineer Intern', '大模型算法实习生')}</strong><br />
-      <a href="https://www.meituan.com/">{t('Meituan', '美团')}</a> · {t('AIGC Team, Fulfillment Platform, Local Commerce', '核心本地商业 · 履约平台技术部 · AIGC 与数字化组')}<br />
-      <small>{t('Optimized the retrieval-augmented generation system in the Rider Assistant app.', '优化骑手助手 App 的检索增强生成系统。')}</small>
+      <strong>{t('RAG Algorithm Intern · Rider Assistant App', 'RAG 算法实习生 · 骑手助手 App 检索增强系统')}</strong><br />
+      <a href="https://www.meituan.com/">{t('Meituan', '美团')}</a> · {t('Local Commerce / Fulfillment Platform / AIGC Team', '本地商业 / 履约平台 / AIGC 组')}<br />
+      {t('Beijing, China', '中国，北京')}<br />
+      <small>{t(
+        'Built and optimized the retrieval-augmented generation (RAG) system in the Rider Assistant app. Developed the knowledge base, retrieval pipeline, and answer generation for common rider questions, improving the accuracy and stability of retrieval-augmented answers.',
+        '负责骑手助手 App 中 RAG 系统的研发与优化，围绕骑手常见问题构建知识库、检索召回与回答生成链路，提升检索增强问答的准确性与稳定性。',
+      )}</small>
     </TimelineItem>
   </div>;
 }
